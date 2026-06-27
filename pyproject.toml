@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cot-contracts"
+version = "0.1.0"
+description = "Design-by-contract for reasoning: declare and ENFORCE the chain of thought a model must follow (steps, order, gates, evidence, tools), verify it clause-by-clause with a cross-model judge, and export conformant traces as LoRA fine-tune data."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Amarel Taylor Scott" }]
+keywords = ["chain-of-thought", "reasoning", "contracts", "llm", "verification", "lora", "fine-tuning", "guardrails"]
+dependencies = []
+
+[project.scripts]
+cotc = "cotc.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["cotc"]

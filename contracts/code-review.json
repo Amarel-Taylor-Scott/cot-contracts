@@ -1,0 +1,15 @@
+{
+  "id": "code-review",
+  "name": "Structured code review",
+  "description": "Review across fixed dimensions before a verdict, so nothing is skipped.",
+  "steps": [
+    {"key": "summary", "instruction": "Summarize what the code is supposed to do.", "min_chars": 30},
+    {"key": "correctness", "instruction": "Identify correctness bugs, or state 'none found' with why.", "min_chars": 30, "judge": "names concrete correctness issues or justifies their absence"},
+    {"key": "edge_cases", "instruction": "List edge cases / inputs that could break it (one '- ' bullet each).", "min_items": 2},
+    {"key": "security", "instruction": "Note any security/safety concerns (injection, unvalidated input, secrets), or 'none'.", "min_chars": 15},
+    {"key": "verify", "instruction": "Re-read your findings and drop any that are wrong or stylistic-only.", "gate": true, "judge": "actually filters its own findings for validity rather than repeating them"}
+  ],
+  "answer_instruction": "Give a verdict (approve / changes-needed) with the top 1-3 actionable items.",
+  "answer_min_chars": 20,
+  "retries": 2
+}

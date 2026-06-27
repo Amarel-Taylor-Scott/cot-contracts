@@ -1,0 +1,15 @@
+{
+  "id": "debug",
+  "name": "Disciplined debugging",
+  "description": "Diagnose before fixing: reproduce, hypothesize, gather evidence, then fix and verify.",
+  "steps": [
+    {"key": "reproduce", "instruction": "State the exact failing behavior and how to trigger it.", "min_chars": 30},
+    {"key": "hypotheses", "instruction": "List candidate root causes (one '- ' bullet each).", "min_items": 2},
+    {"key": "evidence", "instruction": "For each hypothesis, cite the specific evidence that supports or rules it out.", "min_chars": 50, "gate": true, "judge": "ties concrete evidence to each hypothesis rather than guessing"},
+    {"key": "fix", "instruction": "Give the minimal change that addresses the confirmed root cause.", "gate": true, "min_chars": 20},
+    {"key": "verify", "instruction": "State how to confirm the fix works AND that it doesn't break related behavior.", "gate": true, "judge": "describes a concrete check of the fix, not a vague claim"}
+  ],
+  "answer_instruction": "Summarize the root cause and the fix in 1-2 sentences.",
+  "answer_min_chars": 20,
+  "retries": 2
+}

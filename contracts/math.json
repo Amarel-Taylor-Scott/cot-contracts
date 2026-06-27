@@ -1,0 +1,15 @@
+{
+  "id": "math",
+  "name": "Checked arithmetic/quant reasoning",
+  "description": "Plan, compute with an actual tool (not mental math), then independently check before answering.",
+  "steps": [
+    {"key": "restate", "instruction": "Restate the problem and what is being asked, with units.", "min_chars": 25},
+    {"key": "plan", "instruction": "Lay out the steps/formulas you'll use.", "min_chars": 25},
+    {"key": "compute", "instruction": "Do the calculation. Use the calc tool for every arithmetic step: write lines like '>>> calc(3*(4+5))'.", "gate": true, "must_include": [">>>\\s*calc\\("]},
+    {"key": "check", "instruction": "Independently sanity-check the result (estimate, units, or a second method).", "gate": true, "judge": "performs a genuine independent check, not a restatement of the computation"}
+  ],
+  "answer_instruction": "Give the final value with units.",
+  "answer_min_chars": 1,
+  "required_tools": ["calc"],
+  "retries": 2
+}

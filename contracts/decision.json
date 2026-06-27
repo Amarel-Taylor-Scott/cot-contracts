@@ -1,0 +1,14 @@
+{
+  "id": "decision",
+  "name": "Reasoned decision",
+  "description": "Decide only after framing constraints, weighing real alternatives, and checking the choice against every constraint.",
+  "steps": [
+    {"key": "frame", "instruction": "Restate the decision to make and the constraints/criteria that matter.", "min_chars": 40, "judge": "clearly restates the actual decision and its key constraints"},
+    {"key": "alternatives", "instruction": "List the realistic options (one '- ' bullet each).", "min_items": 2},
+    {"key": "tradeoffs", "instruction": "For each option, give its main pro and main con.", "min_chars": 60, "gate": true},
+    {"key": "verify", "instruction": "Check the leading option against EACH constraint from [[frame]]; name any it fails.", "gate": true, "judge": "actually checks the chosen option against the constraints stated in frame, not generic praise"}
+  ],
+  "answer_instruction": "State the decision and a one-sentence justification.",
+  "answer_min_chars": 15,
+  "retries": 2
+}
