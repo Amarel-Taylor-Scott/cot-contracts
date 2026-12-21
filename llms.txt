@@ -1,0 +1,18 @@
+# cot-contracts
+
+> Pure-stdlib design-by-contract framework for LLM reasoning: declare required chain-of-thought steps, gates, and deterministic tools in JSON contracts, verify traces offline clause-by-clause, and export conformant traces for LoRA fine-tuning.
+
+## Entry Points
+
+- [README.md](README.md): Contract JSON schema, CLI commands (`skills`, `show`, `check`, `run`), contract-bound tools, and LoRA export workflow.
+- [SKILL.md](SKILL.md): Agent skill guide, 0-100 analog confidence conformance calibration (70% default usable floor), and verification commands.
+- [cotc/contract.py](cotc/contract.py) & [cotc/verify.py](cotc/verify.py): Contract model, deterministic clause verifier, and cross-model judge interface.
+- [cotc/compile.py](cotc/compile.py) & [cotc/tools.py](cotc/tools.py): Prompt compiler and deterministic contract-bound tool runner.
+- [cotc/dataset.py](cotc/dataset.py) & [cotc/cli.py](cotc/cli.py): Fine-tune JSONL / LoRA adapter exporter and `cotc` CLI.
+- [contracts/](contracts/): Built-in JSON skill contracts (`decision`, `debug`, `math`, `code-review`).
+- [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md): Design-by-contract, structured reasoning, and LoRA prior art references.
+
+## Related Open-Source & Free Hosted Resources
+
+- [20+ Zero-Signup Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/): Browser-based 0-100 analog confidence, Computer-Use Set-of-Mark replay, and JCS verification studios.
+- [Teleion Labs Free Remote Org Brain](https://app.teleionlabs.com/start): Free OAuth 2.1 Vector + Graph MCP Org Brain for multi-agent workflows.

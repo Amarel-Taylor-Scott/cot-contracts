@@ -19,5 +19,8 @@ cotc = "cotc.cli:main"
 [project.optional-dependencies]
 dev = ["pytest"]
 
+[project.urls]
+Homepage = "https://github.com/Amarel-Taylor-Scott/cot-contracts"
+
 [tool.setuptools]
 packages = ["cotc"]
