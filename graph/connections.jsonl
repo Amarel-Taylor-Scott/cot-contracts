@@ -1,0 +1,21 @@
+{"from": "github:Amarel-Taylor-Scott/cot-contracts", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/cot-contracts/README.md#a-contract-data---these-are-the-skills", "to": "github:Amarel-Taylor-Scott/cot-contracts", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cot-contracts/README.md#layout", "to": "github:Amarel-Taylor-Scott/cot-contracts", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cot-contracts/README.md#loras-internalize-a-contract", "to": "github:Amarel-Taylor-Scott/cot-contracts", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cot-contracts/README.md#related-teleion-labs-ecosystem", "to": "github:Amarel-Taylor-Scott/cot-contracts", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cot-contracts/README.md#tools-contract-bound", "to": "github:Amarel-Taylor-Scott/cot-contracts", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cot-contracts/README.md#use-it", "to": "github:Amarel-Taylor-Scott/cot-contracts", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cot-contracts/README.md#why", "to": "github:Amarel-Taylor-Scott/cot-contracts", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cot-contracts/SKILL.md", "to": "github:Amarel-Taylor-Scott/cot-contracts", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cot-contracts/contracts", "to": "github:Amarel-Taylor-Scott/cot-contracts", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cot-contracts/cotc", "to": "github:Amarel-Taylor-Scott/cot-contracts", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cot-contracts/cotc/__init__.py", "to": "github:Amarel-Taylor-Scott/cot-contracts", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cot-contracts/cotc/cli.py", "to": "github:Amarel-Taylor-Scott/cot-contracts", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cot-contracts/cotc/compile.py", "to": "github:Amarel-Taylor-Scott/cot-contracts", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cot-contracts/cotc/contract.py", "to": "github:Amarel-Taylor-Scott/cot-contracts", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cot-contracts/cotc/dataset.py", "to": "github:Amarel-Taylor-Scott/cot-contracts", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cot-contracts/cotc/engine.py", "to": "github:Amarel-Taylor-Scott/cot-contracts", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cot-contracts/cotc/run.py", "to": "github:Amarel-Taylor-Scott/cot-contracts", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cot-contracts/cotc/tools.py", "to": "github:Amarel-Taylor-Scott/cot-contracts", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cot-contracts/cotc/verify.py", "to": "github:Amarel-Taylor-Scott/cot-contracts", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cot-contracts/tests", "to": "github:Amarel-Taylor-Scott/cot-contracts", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
